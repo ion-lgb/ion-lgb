@@ -1,10 +1,16 @@
+<div align="center">
+
 # ion
 
-草根站长 / IDC 商家 / FEA @ **TASERVER** · Guangzhou, China
+**草根站长 · IDC 商家 · FEA · @ TASERVER**
 
 长期从事服务器基础设施与带外运维工作，业余基于实际使用需求开发本地优先的客户端与自动化工具。相比大而全的云端方案，更倾向于协议可靠、开箱即用、不依赖复杂外部条件的轻量工程实现。
 
-[Blog: jxe.cc](https://www.jxe.cc) · [X: @lgb_ion](https://x.com/lgb_ion) · [GitHub: @ion-lgb](https://github.com/ion-lgb)
+[![Blog](https://img.shields.io/badge/Blog-jxe.cc-111827?style=flat-square&logo=rss&logoColor=white)](https://www.jxe.cc)
+[![X](https://img.shields.io/badge/X-@lgb__ion-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/lgb_ion)
+[![Location](https://img.shields.io/badge/Location-Guangzhou%2C%20China-0ea5e9?style=flat-square)](https://github.com/ion-lgb)
+
+</div>
 
 ---
 
@@ -43,8 +49,18 @@
 
 ### 常用技术栈
 
-| 领域 | 技术与工具 |
-| :--- | :--- |
-| 带外管理与监控 | `IPMI / RMCP` · `Redfish` · `Prometheus` · `Grafana` · `ipmi_exporter` · `Linux` |
-| 桌面与移动客户端 | `Kotlin` · `Jetpack Compose` · `Room` · `C# (.NET 8 / WPF)` · `macOS` |
-| 脚本与服务 | `Python` · `REST API` · `Docker` · `WebDAV` |
+**语言与框架**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+
+**运维与基础设施**
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
