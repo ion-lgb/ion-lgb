@@ -24,26 +24,14 @@
 
 ### 公开项目
 
-#### 基础设施与运维工具
-
-- **[bmc-monitor](https://github.com/ion-lgb/bmc-monitor)** — 服务器 BMC / IPMI 带外监控开箱方案  
-  基于 `Prometheus`、`Grafana` 与 `ipmi_exporter` 构建，配套 Web 管理页面实现零手改 YAML、零重启增删主机；状态严格区分「在线 / 部分异常 / 失联 / 未知」，提供机房总览（功耗、电费估算、PSU 效率、进风温度、GPU）与单机传感器下钻看板。
-
-- **[scanbmc](https://github.com/ion-lgb/scanbmc)** — Windows 原生局域网 BMC 发现与审计工具  
-  使用 `C# (.NET 8 + WPF)` 编写的纯只读扫描器。通过 UDP/623 IPMI、ASF Presence Ping 与 `/redfish/v1/` 真实协议校验区分设备而非猜端口；支持识别 Dell iDRAC、HPE iLO、Supermicro、华为 iBMC、浪潮、新华三 HDM 等十余种厂商设备，并兼容嵌入式 BMC 常见的截断 `chunked/gzip` HTTP 响应。
-
-- **[TerminalPro](https://github.com/ion-lgb/TerminalPro)** — macOS 原生专业 SSH 客户端 / 运维工作台 *(筹备中)*
-
-#### 原生客户端与自动化
-
-- **[lusound](https://github.com/ion-lgb/lusound)（琉声 LuSound）** — Android 本地与私有云音乐播放器  
-  基于 `Kotlin` 构建，将设备本地音频与自建 `Navidrome / Subsonic`、`Jellyfin`（及实验性 `Plex`）音乐库汇集到同一资料库，支持混合队列、歌词与液态玻璃视觉界面。
-
-- **[baoxiaoguanli](https://github.com/ion-lgb/baoxiaoguanli)（报销管理）** — 本地优先的 Android 出差费用与报销应用  
-  基于 `Kotlin`、`Jetpack Compose` 与 `Room` 构建：集成端侧离线 ML Kit 中文 OCR 自动识别常规票据与数电电子发票，支持生成 PDF 报销单、导出 Excel + 凭证压缩包、生物识别应用锁，以及手动与每日自动 `WebDAV` 备份恢复。
-
-- **[WordPress-Article-Generator](https://github.com/ion-lgb/WordPress-Article-Generator)** — 自动化文章生成与发布系统  
-  面向千篇级内容生产的 `Python` 管线，接入 OpenAI API 与 WordPress REST API，内置并发调度、速率限制（Rate Limiting）与断点续传（Checkpoint / Resume）状态持久化。
+| 项目 | 方向 | 核心能力与特点 | 技术栈 |
+| :--- | :--- | :--- | :--- |
+| [**bmc-monitor**](https://github.com/ion-lgb/bmc-monitor) | 运维监控 | 服务器 BMC/IPMI 带外监控开箱方案：Web 页面零手改 YAML、零重启增删主机；区分在线、部分异常、失联与未知状态，内置机房总览（功耗、电费、PSU 效率、进风温度、GPU）与单机下钻看板 | `Python` `Prometheus` `Grafana` |
+| [**scanbmc**](https://github.com/ion-lgb/scanbmc) | 运维审计 | Windows 原生局域网 BMC 只读发现工具：通过 UDP/623 IPMI、ASF Presence Ping 与 `/redfish/v1/` 真实协议校验而非猜端口，精准识别 Dell iDRAC、HPE iLO、Supermicro、华为 iBMC、浪潮、新华三 HDM 等十余家厂商，兼容截断 chunked/gzip 响应 | `C#` `.NET 8` `WPF` |
+| [**TerminalPro**](https://github.com/ion-lgb/TerminalPro) | 运维客户端 | macOS 原生专业 SSH 客户端与运维工作台（筹备中） | `macOS` `SSH` |
+| [**lusound**（琉声）](https://github.com/ion-lgb/lusound) | 移动应用 | Android 本地与私有云音乐播放器：聚合本地音频与自建 Navidrome/Subsonic、Jellyfin（及实验性 Plex）资料库，支持混合播放队列、歌词与液态玻璃界面 | `Kotlin` `Android` |
+| [**baoxiaoguanli**](https://github.com/ion-lgb/baoxiaoguanli) | 移动应用 | 本地优先的 Android 出差费用与报销管理：支持端侧离线 ML Kit 中文及数电发票 OCR、分类统计、PDF 报销单、Excel+凭证打包导出、生物识别应用锁与每日 WebDAV 自动备份 | `Kotlin` `Compose` `Room` |
+| [**WordPress-Article-Generator**](https://github.com/ion-lgb/WordPress-Article-Generator) | 自动化 | 面向千篇级内容生产的文章生成与发布管线：对接 OpenAI API 与 WordPress REST API，内置并发处理、速率限制与断点续传持久化 | `Python` `REST API` |
 
 ---
 
